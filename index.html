@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+</head>
+<body>
+    <h1>Calculadora</h1>
+    <input type="number" name="txtn1" id="txtn1">
+    <input type="number" name="txtn2" id="txtn2">
+    <input type="button" value="Somar" onclick="somar()">
+    <input type="button" value="Subtrair" onclick="subtrair()">
+    <input type="button" value="Multiplicar" onclick="multiplicar()">
+    <input type="button" value="Dividir" onclick="dividir()">
+    <div id="res">Resultado: </div>
+    <script>
+
+        function somar() {
+            var tn1 = window.document.querySelector('#txtn1')
+            var tn2 = window.document.querySelector('#txtn2')
+            var res = window.document.querySelector('#res')
+            var n1 = Number(tn1.value)
+            var n2 = Number(tn2.value)
+            var s = n1 + n2
+            res.innerHTML = `Resultado: <strong>${s}</strong>`
+        }
+
+        function subtrair() {
+            var tn1 = window.document.querySelector('#txtn1')
+            var tn2 = window.document.querySelector('#txtn2')
+            var res = window.document.querySelector('#res')
+            var n1 = Number(tn1.value)
+            var n2 = Number(tn2.value)
+            var s = n1 - n2
+            res.innerHTML = `Resultado: <strong>${s}</strong>`
+        }
+
+        function multiplicar() {
+            var tn1 = window.document.querySelector('#txtn1')
+            var tn2 = window.document.querySelector('#txtn2')
+            var res = window.document.querySelector('#res')
+            var n1 = Number(tn1.value)
+            var n2 = Number(tn2.value)
+            var s = n1 * n2
+            res.innerHTML = `Resultado: <strong>${s}</strong>`
+        }
+
+        function dividir() {
+            var tn1 = window.document.querySelector('#txtn1')
+            var tn2 = window.document.querySelector('#txtn2')
+            var res = window.document.querySelector('#res')
+            var n1 = Number(tn1.value)
+            var n2 = Number(tn2.value)
+            if (n2 === 0) {
+                res.innerHTML = "Erro: Divisão por zero não é permitida."
+                return
+            }
+            var s = n1 / n2
+            res.innerHTML = `Resultado: <strong>${s}</strong>`
+        }
+    </script>
+</body>
+</html>
